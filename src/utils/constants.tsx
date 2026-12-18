@@ -10,8 +10,17 @@ import { ReduxIcon } from "../assets/icons/ReduxIcon";
 import { TailwindIcon } from "../assets/icons/TailwindIcon";
 import { TyIcon } from "../assets/icons/TyIcon";
 import { VitestIcon } from "../assets/icons/VitestIcon";
+import { TextBadgeIcon } from "../assets/icons/TextBadgeIcon";
 
 export const logos = [
+  {
+    component: <TextBadgeIcon lines={["SQL"]} className="size-20" />,
+    alt: "SQL",
+  },
+  {
+    component: <TextBadgeIcon lines={["Power", "BI"]} className="size-20" />,
+    alt: "Power BI",
+  },
   {
     component: <HTML5Icon className="size-20" />,
     alt: "HTML5",
@@ -157,7 +166,9 @@ export const SKILL_GROUPS = [
   {
     title: "Data & Visualization",
     skills: [
-      "SQL / PostgreSQL",
+      "SQL",
+      "PostgreSQL",
+      "Power BI",
       "Google Sheets & Apps Script",
       "Excel",
       "GraphPad Prism",
