@@ -20,7 +20,7 @@ export const Hero = () => {
           href="/#contact"
           className="flex items-center transition md:justify-center md:hover:scale-105"
         >
-          <Badge>Available for work</Badge>
+          <Badge>Open to data analyst roles</Badge>
         </a>
       </div>
       <div className="flex items-center">
@@ -33,14 +33,13 @@ export const Hero = () => {
        text-gray-800 dark:[&>strong]:text-yellow-200 [&>strong]:text-purple-500 [&>strong]:font-semibold
          dark:text-gray-300 text-pretty text-left"
       >
-        +5 years of experience.
-        <strong> Data-focused Full Stack Developer with a PhD in Chemistry </strong>{" "}
-        from Argentina. I turn research and operational data into clear
-        answers: <strong>data analysis, automated data workflows and dashboards</strong>,
-        with{" "}
-        <strong>React, TypeScript, Node.js, Nest.js and PostgreSQL.</strong> My
-        scientific training shapes how I work: ask precise questions, trust the
-        data, and make results easy to understand.
+        Biomedical researcher turned data professional.
+        <strong> PhD in Chemistry, postdoctoral research in Adelaide </strong>{" "}
+        and +5 years building software. I analyse research and operational
+        data, <strong>automate data workflows and build dashboards</strong>{" "}
+        with <strong>SQL, PostgreSQL, React and Node.js</strong>. My scientific
+        training shapes how I work: ask precise questions, trust the data, and
+        make results easy to understand.
       </p>
       <nav className="flex flex-wrap items-center gap-3 mt-8">
         <SocialPill href="/#contact" external={false}>

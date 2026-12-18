@@ -1,6 +1,6 @@
 # Alvaro Nieto – Portfolio
 
-Personal portfolio of Alvaro Nieto, Full Stack Developer.
+Personal portfolio of Alvaro Nieto: biomedical research, data analysis and software development.
 
 **Live:** https://alvaro-web-portfolio.netlify.app/
 

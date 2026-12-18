@@ -6,10 +6,10 @@ export const AboutMe = () => {
       <div className="[&>p]:mb-4 [&>p>strong]:text-purple-500 dark:[&>p>strong]:text-yellow-100 [&>p>strong]:font-normal [&>p>strong]:font-mono text-pretty order-2 md:order-1">
         <p>
           Hi! I'm <strong>Alvaro Nieto</strong>, a
-          <strong> Full Stack Developer</strong> who started out as a
-          scientist, with experience building{" "}
-          <strong>SPA applications</strong> using technologies such as React,
-          TypeScript, and Tailwind.
+          <strong> biomedical researcher</strong> turned data professional,
+          with a PhD in Chemistry and 5+ years building{" "}
+          <strong>data tools and web applications</strong> with SQL,
+          PostgreSQL, React, and TypeScript.
         </p>
 
         <p>
@@ -18,8 +18,9 @@ export const AboutMe = () => {
           <strong>PhD in Chemistry</strong>, studying at the Universidad
           Nacional de Córdoba in Argentina. Research taught me to ask precise
           questions, work with messy data, and care about results other people
-          can rely on. In 2020 I switched careers through a full-stack
-          bootcamp and have been building for the web ever since.
+          can rely on. In 2020 I added software to my scientific skills
+          through a full-stack bootcamp and have been building for the web ever
+          since.
         </p>
 
         <p>
