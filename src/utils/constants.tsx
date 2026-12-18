@@ -79,6 +79,7 @@ export const EXPERIENCE = [
     description:
       "Building a scientific software platform for structured data workflows and digital tools for research and health-related use cases.",
     highlights: [
+      "Built an early-stage Electronic Lab Notebook prototype with NestJS, PostgreSQL, Drizzle ORM and React, working with the CEO to turn scientific workflow needs into technical designs; it did not reach MVP stage.",
       "Develop and maintain frontend features with React and TypeScript, focusing on usability, accessibility and performance.",
       "Integrate frontend components with REST APIs, managing application state and data flows across the system.",
       "Contribute to backend development with Node.js and Nest.js, supporting structured, accuracy-critical data workflows.",
@@ -120,6 +121,9 @@ export const EXPERIENCE = [
       "Led development of key SPA features with React and TypeScript, improving the scalability and maintainability of the platform.",
       "Reduced bundle sizes by 5% to 20% across four products, and achieved a 30% improvement in loading times by introducing unit testing and performance profiling.",
       "Implemented a design system with UI/UX teams, reducing feature development time by 25%, and integrated REST APIs with backend teams.",
+      "Integrated company REST APIs into React applications, selecting and transforming response data for clearer presentation in business workflows.",
+      "Contributed to an internal user-management dashboard prototype, building Material UI data tables connected to company APIs.",
+      "Worked with business analysts, designers, backend engineers and QA on requirements, Jira tickets and feature validation.",
       "Owned frontend technical decisions and mentored junior developers.",
     ],
     link: "https://www.datazoo.com/",
@@ -168,7 +172,8 @@ export const SKILL_GROUPS = [
     skills: [
       "SQL",
       "PostgreSQL",
-      "Power BI",
+      "Power BI (learning)",
+      "Statistical analysis",
       "Google Sheets & Apps Script",
       "Excel",
       "GraphPad Prism",
